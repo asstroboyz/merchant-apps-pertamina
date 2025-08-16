@@ -7,8 +7,8 @@ const { chromium } = require('playwright');
     // 1. Akses login
     await page.goto('https://subsiditepatlpg.mypertamina.id/merchant-login', { waitUntil: 'networkidle' });
 
-    await page.fill('#mantine-r0', '_');
-    await page.fill('#mantine-r1', '_');
+    await page.fill('#mantine-r0', '085329213860');
+    await page.fill('#mantine-r1', '303021');
     await page.click('button[type="submit"]');
 
     await page.waitForNavigation({ waitUntil: 'networkidle' });
